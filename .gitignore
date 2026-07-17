@@ -1,0 +1,16 @@
+# SAS logs and output files
+*.log
+*.lst
+
+# SAS datasets and indexes
+*.sas7bdat
+*.sas7bndx
+
+# Temporary and lock files
+*.lck
+*.tmp
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
